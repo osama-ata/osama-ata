@@ -27,4 +27,4 @@ Contracts and commercial manager working on major construction and infrastructur
 
 ## Find me
 
-[osamata.com](https://osamata.com) · [awesome-aeco.org](https://awesome-aeco.org) · [LinkedIn](https://www.linkedin.com/in/osamata)
+[osamata.com](https://osamata.com) · [awesome-aeco.org](https://awesome-aeco.org) · [LinkedIn](https://www.linkedin.com/in/osamata) · [ORCID](https://orcid.org/0009-0006-2951-5712)
